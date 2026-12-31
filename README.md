@@ -19,6 +19,11 @@ además puedes ver cuanto llevas de puntos en cualquier momento escribiendo "pun
 # funciona en todo
 ademas funciona en cualquier computadora no importa que es muy lenta o muy rapida.
 corre en Windows, Mac incluso linux.
-pesa muy pocos KB y hasta cabe en disquete.
 no ocupa casi nada de espacio.
+# caracteristicas
+tus puntos se guardan al salir del juego y cuando vuelves a abrir el juego siguen ahi
+muchas pistas para responder
+pesa menos de 20 KB y no ocupa casi nada de espacio
+funciona en todo
+no tiene anuncios.
 GRACIAS POR DESCARGARLO Y DISFRUTARLO.
